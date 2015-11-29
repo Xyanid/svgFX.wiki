@@ -1,6 +1,7 @@
 # ToDo
 The current Todo list for the lib contains the following items:
-* [Implement styles which reference element classes](https://github.com/Xyanid/svgFX/wiki/_new#implement-styles-which-reference-element-classes)
+* [Implement styles which reference element classes](https://github.com/Xyanid/svgFX/wiki/#implement-styles-which-reference-element-classes)
+* [Support percentage based values](https://github.com/Xyanid/svgFX/wiki/ToDo/#support-percentage-based-values)
 
 ## Implement styles which reference element classes
 Currently an element can reference a style via its _class_ attribute. It should however be possible to also define styles which are to be applied on certain element classes, thus these styles are not directly referenced.
@@ -23,3 +24,11 @@ Currently an element can reference a style via its _class_ attribute. It should 
 </svg>
 ```
 The above would style a every rect and circle using he provided styles.
+
+## Support percentage based values
+Currently it is not possible to set percentage based values. For example the following svg data would lead to an error.
+```xml
+<svg width="120" height="220" viewPort="0 0 120 120" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <rect class="rectClass" x="10" y="10" width="10%" height="10%"/>
+</svg>
+```
