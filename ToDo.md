@@ -1,7 +1,7 @@
 # ToDo
 The current Todo list for the lib contains the following items:
-* [Implement styles which reference element classes](https://github.com/Xyanid/svgFX/wiki/#implement-styles-which-reference-element-classes)
-* [Support percentage based values](https://github.com/Xyanid/svgFX/wiki/ToDo/#support-percentage-based-values)
+* [Implement styles which reference element classes](https://github.com/Xyanid/svgFX/wiki/ToDo#implement-styles-which-reference-element-classes)
+* [Support percentage based values](https://github.com/Xyanid/svgFX/wiki/ToDo#support-percentage-based-values)
 
 ## Implement styles which reference element classes
 Currently an element can reference a style via its _class_ attribute. It should however be possible to also define styles which are to be applied on certain element classes, thus these styles are not directly referenced.
