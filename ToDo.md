@@ -46,9 +46,5 @@ Currently text elements are not supported, hence the following text would not be
         font-size="55">
     Hello, out there
   </text>
-
-  <!-- Show outline of canvas using 'rect' element -->
-  <rect x="1" y="1" width="998" height="298"
-        fill="none" stroke-width="2" />
 </svg>
 ```
