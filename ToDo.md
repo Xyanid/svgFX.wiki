@@ -36,4 +36,19 @@ Currently it is not possible to set percentage based values. For example the fol
 ```
 
 ## Support text elements
-Currently text elements are not supported
+Currently text elements are not supported, hence the following text would not be displayed.
+```xml
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="100px" height="30px" viewBox="0 0 1000 300">
+
+  <text x="250" y="150" 
+        font-family="Verdana" 
+        font-size="55">
+    Hello, out there
+  </text>
+
+  <!-- Show outline of canvas using 'rect' element -->
+  <rect x="1" y="1" width="998" height="298"
+        fill="none" stroke-width="2" />
+</svg>
+```
