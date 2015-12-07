@@ -1,4 +1,3 @@
-# Style Handling
 Since SVG offers three ways to style an element, there is a certain rule which style is prioritized and how styles are combined.
 
 ## The three ways to style
