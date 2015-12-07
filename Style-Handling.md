@@ -5,7 +5,7 @@ Since SVG offers three ways to style an element, there is a certain rule which s
 2. Via the style attribute, this means the svg element has a direct style.
 3. Via the class attribute, this means the svg element references an existing style.
 
-In the current implementation presentation attriubtes are preferred, followed by the style attribute and then the class attribute. This means that the style attribute can not overwrite style properties provided by the presentation attriubtes. It can however add style properties which are not found in the presentation attributes yet, the same is true for the class attribute.
+In the current implementation presentation attriubtes are preferred, followed by the style attribute and then the class attribute. This means that the style attribute can not overwrite style properties provided by the presentation attributes. It can however add style properties which are not found in the presentation attributes yet, the same is true for the class attribute.
 
 ## Example 
 To illustrate this we will take the following svg file.
