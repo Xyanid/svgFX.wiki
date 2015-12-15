@@ -13,7 +13,7 @@ As long as `parser.clear();` has not yet been called, a call of `parser.getResul
 Also while the parser is not yet done parsing, a call to `parser.parse(file);` will result in an SVGException being thrown.
 
 # Quick Example using the SVGGroup
-Currently the framework contains a SVGGroup which already has the ability to load svg data from a file. However this element will be moved into an own framework once the 
+Currently the framework contains a SVGGroup which already has the ability to load svg data from a file. However this element will be moved into an own framework once the I get the framework fully functional.
 
 In your FXML use the SVGGroup like this, note that you will need to import the group 
 ```xml
