@@ -13,4 +13,4 @@ As long as `parser.clear();` has not yet been called, a call of `parser.getResul
 Also while the parser is not yet done parsing, a call to `parser.parse(file);` will result in an SVGException being thrown.
 
 # Using styleableFX
-Another framework alled [styleableFX](https://github.com/Xyanid/styleableFX) facilites the functionality provided by the `SVGParser` into a own component called `SVGGroup`. To learn how to use if follow this [link](https://github.com/Xyanid/styleableFX/wiki/Displaying-svg-files). 
+Another library called [styleableFX](https://github.com/Xyanid/styleableFX) facilites the functionality provided by the `SVGParser` into an own component called `SVGGroup`. To learn how to use if follow this [link](https://github.com/Xyanid/styleableFX/wiki/Displaying-svg-files). 
