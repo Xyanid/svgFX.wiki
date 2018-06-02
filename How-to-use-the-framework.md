@@ -12,29 +12,5 @@ As long as `parser.clear();` has not yet been called, a call of `parser.getResul
 
 Also while the parser is not yet done parsing, a call to `parser.parse(file);` will result in an SVGException being thrown.
 
-# Quick Example using the SVGGroup
-Currently the framework contains a SVGGroup which already has the ability to load svg data from a file. However this element will be moved into an own framework once the I get the framework fully functional.
-
-In your FXML use the SVGGroup like this, note that you will need to import the group 
-```xml
-<?import de.saxsys.svgfx.core.*?>
-...
-<SVGGroup fx:id="svgGroup" GridPane.halignment="CENTER" GridPane.rowIndex="1" GridPane.valignment="CENTER" />
-...
-```
-In your CSS style there are different ways to configure the path to the svg file you want to load.
-
-##### Direct link
-This is a direct link to the svg file you want to load.
-```xml
-#svgGroup {
-	-saxsys-svg-url: "D:\svg\maximize.svg";
-}
-```
-##### Resource folder
-This will look up the file in the path of the resource folder.
-```xml
-#svgGroup {
-	-saxsys-svg-url: "svg/maximize.svg";
-}
-```
+# Using styleableFX
+Another framework alled [styleableFX](https://github.com/Xyanid/styleableFX) facilites the functionality provided by the `SVGParser` into a own component called `SVGGroup`. To learn how to use if follow this [link](https://github.com/Xyanid/styleableFX/wiki/Displaying-svg-files). 
